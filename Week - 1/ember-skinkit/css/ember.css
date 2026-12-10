@@ -742,11 +742,15 @@ body .marquee-item:nth-child(even){-webkit-text-stroke:0;color:var(--eb-accent-d
   body .split.flip .split-media{order:0}
 }
 @media(prefers-reduced-motion:reduce){body .marquee-track{animation:none}body .tab-panel.is-active{animation:none}}
-@media(max-width:600px){body .tab-list{display:grid;grid-template-columns:1fr;overflow:visible}body .tab{width:100%;text-align:left}}
+@media(max-width:600px){
+  body .tab-list{display:grid;grid-template-columns:1fr;gap:var(--eb-space-2);padding:0;border:0;border-radius:0;background:transparent;overflow:visible}
+  body .tab{width:100%;text-align:left;border:1px solid var(--eb-border-2);border-radius:var(--eb-radius-md);background:rgba(255,170,110,.04)}
+}
 /* ============================================================
    Ember compat — shared SkinKit class names not used earlier here.
    ============================================================ */
 body .card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--eb-space-5)}
+body #p-origins .card-grid > .card:first-child{transform:none}
 body .card-grid .card{display:flex;flex-direction:column;padding:0}
 body .card-grid .card .card-body{padding:1.2rem 1.2rem 1.4rem}
 body .text-link{color:var(--eb-accent);font-weight:600;font-size:.88rem;border-bottom:1px solid var(--eb-accent-line);padding-bottom:.15em;transition:border-color .2s,color .2s}
