@@ -1,0 +1,14 @@
+{
+  "id": "vhs-club",
+  "name": "VHS Club",
+  "version": "1.0.0",
+  "files": [
+    "sample.html",
+    "README.md",
+    "AGENT.md",
+    "manifest.json",
+    "css/vhs-club.css",
+    "js/vhs-club.js",
+    "assets/favicon.svg"
+  ]
+}
