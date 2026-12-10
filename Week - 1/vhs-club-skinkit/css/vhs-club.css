@@ -74,6 +74,7 @@
 .timeline-item:last-child{padding-bottom:.4rem}
 .timeline-dot{position:absolute;left:-2.55rem;top:.28rem;width:.8rem;height:1rem;border-radius:2px;background:#ffb06f;box-shadow:0 0 14px color-mix(in srgb,var(--accent) 70%,transparent)}
 .timeline-date{font-family:var(--font);font-weight:800;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:#ffb06f}
+:root[data-sk-mode="light"] .timeline-date{color:var(--accent)}
 .timeline-title{margin:.4rem 0 .3rem;font:700 1.5rem/1.1 var(--display);letter-spacing:-.01em;text-shadow:2px 2px 0 #526c7a55}
 .timeline-text{margin:0;color:var(--muted);font-size:.88rem;max-width:58ch}
 
