@@ -1,0 +1,15 @@
+{
+  "id": "cinema",
+  "name": "Cinema",
+  "version": "1.0.0",
+  "files": [
+    "sample.html",
+    "README.md",
+    "AGENT.md",
+    "manifest.json",
+    "css/cinema.css",
+    "js/cinema.js",
+    "assets/favicon.svg",
+    "assets/brand-mark.svg"
+  ]
+}

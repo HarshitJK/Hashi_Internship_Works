@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FRAME is a fictional independent film production studio and the sample site for the Cinema SkinKit theme.">
+  <title>FRAME — Cinema by SkinKit</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script src="js/cinema.js"></script>
+  <link rel="stylesheet" href="css/cinema.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <svg class="cinema-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ci-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#171d27"/><stop offset=".53" stop-color="#654940"/><stop offset=".83" stop-color="#d08a60"/><stop offset="1" stop-color="#efb781"/>
+    </linearGradient>
+    <radialGradient id="ci-sun" cx=".64" cy=".48" r=".4">
+      <stop stop-color="#ffd9a1" stop-opacity=".85"/><stop offset=".25" stop-color="#f1a767" stop-opacity=".6"/><stop offset="1" stop-color="#cc745a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ci-sea" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#604b40"/><stop offset=".52" stop-color="#30383a"/><stop offset="1" stop-color="#121f23"/>
+    </linearGradient>
+    <linearGradient id="ci-rock" x1="0" y1="0" x2=".22" y2="1">
+      <stop stop-color="#735748"/><stop offset=".36" stop-color="#363632"/><stop offset="1" stop-color="#131d20"/>
+    </linearGradient>
+    <linearGradient id="ci-wash" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#1a2c39"/><stop offset=".68" stop-color="#597a7d"/><stop offset="1" stop-color="#cfa68a"/>
+    </linearGradient>
+    <linearGradient id="ci-night" x1="0" y1="0" x2=".55" y2="1">
+      <stop stop-color="#12111e"/><stop offset=".55" stop-color="#30263b"/><stop offset="1" stop-color="#714747"/>
+    </linearGradient>
+    <linearGradient id="ci-home" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#344c53"/><stop offset=".77" stop-color="#bba27c"/><stop offset="1" stop-color="#e3bd89"/>
+    </linearGradient>
+    <linearGradient id="ci-window" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#e4b67d"/><stop offset=".6" stop-color="#a75e45"/><stop offset="1" stop-color="#4f3335"/>
+    </linearGradient>
+    <filter id="ci-grain" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".52" numOctaves="3" seed="9"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="ci-haze"><feGaussianBlur stdDeviation="12"/></filter>
+    <symbol id="ci-art-hero" viewBox="0 0 1280 600">
+    <rect width="1280" height="600" fill="url(#ci-sky)"/>
+    <path fill="#262630" opacity=".58" d="M0 0h1280v56l-135 24-124-16-143 14-161-6-149 40-164 19-183-30L0 135z"/>
+    <path fill="#be8a70" opacity=".24" filter="url(#ci-haze)" d="M0 225l206-40 175 25 171 9 169-45 140-25 192 28 227-48v57l-230 41-177-5-138 28-180 9-162 18-170-28L0 290z"/>
+    <rect width="1280" height="600" fill="url(#ci-sun)"/>
+    <path fill="#ffcc91" opacity=".67" filter="url(#ci-haze)" d="M693 307c122-45 208-57 390-42 58 4 90 15 197 12v28c-175 8-270-4-381 11z"/>
+    <path fill="#4c4949" opacity=".85" d="M0 327l148-21 69 6 107-29 95 18 72-26 74 16 50-12 59 14 88-22 69-12 28 19 83 6 72-21 67 10 85-32 114 23v88H0z"/>
+    <path fill="#353c3f" opacity=".87" d="M0 318l143-22 91 14 86-18 68 23 109-10 95 16 72-9 81 10 102-14 98 13 106-25 54 7 59-16 82 8 34 13v48H0z"/>
+    <path fill="url(#ci-sea)" d="M0 334l157-9 137 1 169 9 175 2 133-9 119 8 165-4 225 1v267H0z"/>
+    <path fill="#e7ad7b" opacity=".45" filter="url(#ci-haze)" d="M536 360c201-18 468-11 744-27v24c-191 18-469 32-744 20z"/>
+    <g stroke="#d3ad83" fill="none" opacity=".4">
+      <path d="M565 387c185-17 444-3 645-24M671 407c122-10 249-12 372-12M592 448c206-17 406-6 565-26M795 369l188-7m-333 51 116-2m324-14 106-7"/>
+      <path d="M561 388c108 13 209 13 292 8m-179 25 196 3m15 20 118-8M517 403l73 1" opacity=".55"/>
+    </g>
+    <path fill="#172623" d="M0 536l139-65 73-21 84 14 44-30 94 22 96-27 86 18 71-45 51 17 41 30 42 2 69 52 92 97H0z"/>
+    <path fill="url(#ci-rock)" d="M0 435l79-6 83 23 59-33 55-44 117-48 72-15 45 5 36-24 62 5 39 8 76-7 56 14 21 39-30 25-83 19-89 49-39 46-79 2-49 24-40 38-51 45H0z"/>
+    <path fill="#131c21" opacity=".78" d="M0 477l92-9 55 11 65-11 58-35 48-13 107-52 100-35 114-17 104 3 47 11 8 12-29 16-101 21-126 85-79 15-73 16-78 50-28 55H0z"/>
+    <g fill="none" stroke="#a27c63" opacity=".37">
+      <path d="M239 437l99-56 90-38 106-30m-198 98 157-61 135-25 99 4m-240 43 126-24 104-7m-179 47 185-36m-121 25 110-17m-387 94 138-49m-295 52 105-38"/>
+    </g>
+    <path d="M811 336c-10 24-90 39-157 69-29 13-38 27-73 37" stroke="#f5c298" fill="none" opacity=".32"/>
+    <path fill="#111a1f" d="M1280 398l-40 29-54 2-43 34-53-3-42 36-59 17-63 45-36 42h390z"/>
+    <path fill="#725345" opacity=".65" d="M1280 393l-36 26-57 8-43 36 45-19 52-6 39-13z"/>
+    
+    <g transform="translate(732 307)">
+      <circle cx="0" cy="-16" r="4.5" fill="#12151a"/><path d="M-4-12h8l3 19-3 9-1 9h-3l-1-14-5 13h-3l4-18-2-11z" fill="#12151a"/>
+      <path d="M-3-10 0-7l-4 12" fill="none" stroke="#e4a775" opacity=".45"/>
+    </g>
+    <rect width="1280" height="600" filter="url(#ci-grain)" opacity=".2" class="cinema-grain-blend"/></symbol>
+    <symbol id="ci-art-horizon" viewBox="0 0 1280 600">
+    <rect width="1280" height="600" fill="url(#ci-sky)"/>
+    <path fill="#262630" opacity=".58" d="M0 0h1280v56l-135 24-124-16-143 14-161-6-149 40-164 19-183-30L0 135z"/>
+    <path fill="#be8a70" opacity=".24" filter="url(#ci-haze)" d="M0 225l206-40 175 25 171 9 169-45 140-25 192 28 227-48v57l-230 41-177-5-138 28-180 9-162 18-170-28L0 290z"/>
+    <rect width="1280" height="600" fill="url(#ci-sun)"/>
+    <path fill="#ffcc91" opacity=".67" filter="url(#ci-haze)" d="M693 307c122-45 208-57 390-42 58 4 90 15 197 12v28c-175 8-270-4-381 11z"/>
+    <path fill="#4c4949" opacity=".85" d="M0 327l148-21 69 6 107-29 95 18 72-26 74 16 50-12 59 14 88-22 69-12 28 19 83 6 72-21 67 10 85-32 114 23v88H0z"/>
+    <path fill="#353c3f" opacity=".87" d="M0 318l143-22 91 14 86-18 68 23 109-10 95 16 72-9 81 10 102-14 98 13 106-25 54 7 59-16 82 8 34 13v48H0z"/>
+    <path fill="url(#ci-sea)" d="M0 334l157-9 137 1 169 9 175 2 133-9 119 8 165-4 225 1v267H0z"/>
+    <path fill="#e7ad7b" opacity=".45" filter="url(#ci-haze)" d="M536 360c201-18 468-11 744-27v24c-191 18-469 32-744 20z"/>
+    <g stroke="#d3ad83" fill="none" opacity=".4">
+      <path d="M565 387c185-17 444-3 645-24M671 407c122-10 249-12 372-12M592 448c206-17 406-6 565-26M795 369l188-7m-333 51 116-2m324-14 106-7"/>
+      <path d="M561 388c108 13 209 13 292 8m-179 25 196 3m15 20 118-8M517 403l73 1" opacity=".55"/>
+    </g>
+    <path fill="#172623" d="M0 536l139-65 73-21 84 14 44-30 94 22 96-27 86 18 71-45 51 17 41 30 42 2 69 52 92 97H0z"/>
+    <path fill="url(#ci-rock)" d="M0 435l79-6 83 23 59-33 55-44 117-48 72-15 45 5 36-24 62 5 39 8 76-7 56 14 21 39-30 25-83 19-89 49-39 46-79 2-49 24-40 38-51 45H0z"/>
+    <path fill="#131c21" opacity=".78" d="M0 477l92-9 55 11 65-11 58-35 48-13 107-52 100-35 114-17 104 3 47 11 8 12-29 16-101 21-126 85-79 15-73 16-78 50-28 55H0z"/>
+    <g fill="none" stroke="#a27c63" opacity=".37">
+      <path d="M239 437l99-56 90-38 106-30m-198 98 157-61 135-25 99 4m-240 43 126-24 104-7m-179 47 185-36m-121 25 110-17m-387 94 138-49m-295 52 105-38"/>
+    </g>
+    <path d="M811 336c-10 24-90 39-157 69-29 13-38 27-73 37" stroke="#f5c298" fill="none" opacity=".32"/>
+    <path fill="#111a1f" d="M1280 398l-40 29-54 2-43 34-53-3-42 36-59 17-63 45-36 42h390z"/>
+    <path fill="#725345" opacity=".65" d="M1280 393l-36 26-57 8-43 36 45-19 52-6 39-13z"/>
+    <path d="M925 355h104m-52-52v105" fill="none" stroke="#f7cfaa" opacity=".29"/>
+    <g transform="translate(732 307)">
+      <circle cx="0" cy="-16" r="4.5" fill="#12151a"/><path d="M-4-12h8l3 19-3 9-1 9h-3l-1-14-5 13h-3l4-18-2-11z" fill="#12151a"/>
+      <path d="M-3-10 0-7l-4 12" fill="none" stroke="#e4a775" opacity=".45"/>
+    </g>
+    <rect width="1280" height="600" filter="url(#ci-grain)" opacity=".2" class="cinema-grain-blend"/></symbol>
+    <symbol id="ci-art-silence" viewBox="0 0 1280 600">
+    <rect width="1280" height="600" fill="url(#ci-wash)"/>
+    <circle cx="835" cy="143" r="75" fill="#e5d2a0" opacity=".58"/>
+    <path fill="#899690" d="M0 393l169-123 121 34 112-192 43 21 94-56 102 173 86-55 100 88 91-94 100 78 71-52 191 119v276H0z"/>
+    <path fill="#576c70" d="M0 374l146-65 121 23 107-99 85 52 66-33 134 132 130-61 89 19 55-58 112 46 116-45 119 53v262H0z"/>
+    <path fill="#c6c0ab" opacity=".58" filter="url(#ci-haze)" d="M0 450l263-41 141 23 218-11 216-48 202 33 240-13v55l-184 11-248-5-227 31-197 4-245-9-179 22z"/>
+    <path fill="#283b43" d="M0 600V442l160 10 62-27 145 57 70 4 52 24 116 2 66-22 66 7 198-61 112 23 74-34 159 38v137z"/>
+    <path fill="#b0a893" opacity=".7" d="M660 530l85-30 78-12-52 24-46 6-45 28-31 54h-74z"/>
+    <path fill="#171c23" d="M0 516l111 41 84-21 160 47 160 17H0zm1280 11-162-17-102 29-71-7-106 68h441z"/>
+    <g fill="#171e22"><circle cx="714" cy="491" r="5"/><path d="M710 497h8l4 14-5 21h-4l-1-12-4 10h-5l4-16z"/></g>
+    <rect width="1280" height="600" filter="url(#ci-grain)" opacity=".17" class="cinema-grain-blend"/></symbol>
+    <symbol id="ci-art-rain" viewBox="0 0 1280 600">
+    <rect width="1280" height="600" fill="url(#ci-wash)"/>
+    <path fill="#26333c" d="M0 0h301v80h157v137h99v187L0 562zm1280 0H921v93H797v170h-85v152l568 147z"/>
+    <path fill="#192730" d="M0 30l370 92 81 270L0 600zm1280 60-321 28-130 281 451 201z"/>
+    <path fill="#3e5054" d="M0 600l549-228h171l560 228z"/>
+    <path fill="#97897a" d="M332 600l240-228h19L453 600zm414 0-88-225h17l168 225z"/>
+    <path fill="#eaaa66" opacity=".33" filter="url(#ci-haze)" d="M762 435l96-27 327 192H840z"/>
+    <path fill="#132028" d="M851 268l155-43v153l-155 50zm-534 15 114 34v93l-114-30z"/>
+    <g fill="#e1a96d"><path d="m869 293 34-10v82l-34 10zm57-17 51-15v84l-51 14z"/><path d="m341 311 52 16v52l-52-16z" opacity=".6"/><path d="m565 344 151 0v21H565z" opacity=".35"/></g>
+    <path stroke="#d4cbac" stroke-width="2" opacity=".28" fill="none" d="M225 558l240-69m-339 87 347-90m382 24 290 67m-318-109 141 29m-536-21 130-32"/>
+    <path stroke="#a5bac8" stroke-width="2" opacity=".21" d="M860 88l-43 111m-209-79-35 97m177-30-35 96m241-97-31 77m-677-130-35 96m286-18-49 139"/>
+    <g fill="#101920"><circle cx="809" cy="397" r="7"/><path d="M802 405h16l5 30-8 20v22h-5l-1-21-7 20h-5l4-24z"/></g>
+    <rect width="1280" height="600" filter="url(#ci-grain)" opacity=".22" class="cinema-grain-blend"/></symbol>
+    <symbol id="ci-art-midnight" viewBox="0 0 1280 600">
+    <rect width="1280" height="600" fill="url(#ci-night)"/>
+    <circle cx="781" cy="283" r="206" fill="#9f6150" opacity=".35" filter="url(#ci-haze)"/>
+    <path fill="#171720" d="M0 242h146v-58h96v91h144v-76h87v73h142v-31h68v359H0z"/>
+    <path fill="#16151d" d="M1280 600H682V8h499v61h99z"/>
+    <path fill="#31252d" d="M712 31h380v432H712z"/>
+    <path fill="#432b34" d="M743 69h308v368H743z"/>
+    <path fill="#e5b280" opacity=".65" filter="url(#ci-haze)" d="M769 107h244v259H769z"/>
+    <path fill="url(#ci-window)" d="M769 107h244v283H769z"/>
+    <path fill="none" stroke="#2a212b" stroke-width="12" d="M892 107v283m-123-143h244"/>
+    <path fill="#4d3335" opacity=".7" d="M777 110l74 1-39 276h-38zm236-2-26 2-27 278h52z"/>
+    <g fill="#271e25"><circle cx="911" cy="299" r="14"/><path d="M883 390l9-72 30-3 17 75z"/></g>
+    <g fill="#ab714d" opacity=".66"><path d="M76 285h10v8H76zm117-55h22v12h-22zm261 52h8v13h-8zm89 75h23v12h-23zm-242 12h25v12h-25zm199 45h8v15h-8z"/></g>
+    <rect width="1280" height="600" filter="url(#ci-grain)" opacity=".26" class="cinema-grain-blend"/></symbol>
+    <symbol id="ci-art-worlds" viewBox="0 0 1280 600">
+    <rect width="1280" height="600" fill="url(#ci-home)"/>
+    <path fill="#6e7564" d="M0 277l119-37 89 15 128-56 67 26 110-36 66 33 111-12 130 36 114-24 79 12 91-44 176 61v349H0z"/>
+    <path fill="#4b655f" d="M0 323l253-34 119 21 156-27 113 8 260-1 192-31 187 24v317H0z"/>
+    <path fill="url(#ci-sea)" d="M0 398l248-45 238 11 163-27 124 24 168-13 214 17 125-8v243H0z"/>
+    <path fill="#d4bd8a" opacity=".47" filter="url(#ci-haze)" d="M353 384l113-19 475-17 96 28-266 26-456 57z"/>
+    <g fill="none" stroke="#d6c59e" opacity=".4"><path d="M268 416l361-26 276 4m-100-22 123-5m-297 72 423-29m-528 72 478-34m-386 62 203-20m-581-12 156-17"/></g>
+    <path fill="#172b2c" d="M0 298l189 29 118 112 171 161H0zm1280 58-162 20-56 46-99 23-57 33-92 122h466z"/>
+    <path fill="#0e1a22" d="M592 447l158-3 64-9-47 28-103 13-44-6z"/>
+    <path fill="#ab684a" d="m592 447 146 2 76-14-55 21-108 8z"/>
+    <path d="M676 447v-94" stroke="#2b2425" stroke-width="5"/><path d="M680 363l57 72-57 2z" fill="#c1a483" opacity=".7"/>
+    <rect width="1280" height="600" filter="url(#ci-grain)" opacity=".23" class="cinema-grain-blend"/></symbol>
+    <symbol id="ci-art-home" viewBox="0 0 1280 600">
+    <rect width="1280" height="600" fill="url(#ci-home)"/>
+    <path fill="#d7a981" opacity=".26" filter="url(#ci-haze)" d="M0 196l248-55 268 52 227-60 265 17 272-54v97l-274 17-185 16-285 47-344-7-192 25z"/>
+    <path fill="#697569" d="M0 354l137-52 194 4 142-39 128 23 136-39 142 36 137-11 117-34 147 42v316H0z"/>
+    <path fill="#485c54" d="M0 379l149-30 124 15 221-21 110-39 182 38 129-18 217-6 148 34v248H0z"/>
+    <path fill="#363f35" d="M0 425l242-24 257 30 204-47 162 28 233-21 182 39v170H0z"/>
+    <path fill="#9c7a57" d="M769 432l-177 60-79 57-173 51h205l101-77 139-91z"/>
+    <path fill="#272831" d="M659 342l103-73 122 62-22 13-103-49-86 60z"/>
+    <path fill="#79544a" d="M680 348l80-53 99 44v98H680z"/>
+    <path fill="#a47f65" d="M681 349l79-52v140h-80z"/>
+    <path fill="#23292b" d="M752 386h25v51h-25z"/><path fill="#e9b579" d="M704 368h28v26h-28zm89-4h36v31h-36z"/>
+    <path fill="#29392e" d="M990 422h-12l3-101h6z"/><path fill="#29392e" d="M978 221l-40 121h85z"/>
+    <path fill="#242f2a" d="M0 600v-66l75-38 200 44 94-22-48 82zm1280 0h-570l145-59 189-24 236-55z"/>
+    <rect width="1280" height="600" filter="url(#ci-grain)" opacity=".22" class="cinema-grain-blend"/></symbol>
+  </defs>
+</svg>
+  <nav class="nav cinema-nav" aria-label="Main navigation">
+    <div class="nav-inner wrap-5xl">
+      <a class="brand" href="#top"><img class="brand-mark" src="assets/brand-mark.svg" width="35" height="35" alt=""><span class="brand-name">FRAME</span></a>
+      <button class="nav-hamburger" type="button" aria-label="Open menu" aria-controls="frame-menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="frame-menu">
+        <a class="nav-link" href="#films">Films</a><a class="nav-link" href="#studio">Studio</a><a class="nav-link" href="#process">Process</a><a class="nav-link" href="#contact">Contact</a>
+        <a class="btn btn-ghost btn-sm cinema-menu-cta" href="#contact">Start a Project</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn btn-ghost btn-sm cinema-mode" type="button" data-sk-mode-toggle aria-pressed="false" hidden>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+          <span class="sr-only" data-mode-label>Use light mode</span>
+        </button>
+        <a class="btn btn-ghost btn-sm cinema-nav-cta" href="#contact">Start a Project <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero cinema-hero" aria-labelledby="hero-title">
+      <div class="cinema-hero-art">
+        <svg class="cinema-hero-still" viewBox="0 0 1280 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#ci-art-hero" width="1280" height="600"/></svg>
+        <div class="cinema-hero-shade"></div>
+        <svg class="cinema-moving-grain" viewBox="0 0 1280 600" preserveAspectRatio="none" aria-hidden="true"><rect width="1280" height="600" filter="url(#ci-grain)"/></svg>
+      </div>
+      <div class="cinema-viewfinder wrap-5xl">
+        <div class="cinema-finder-top"><span>FRAME / SCENE 01</span><span><span class="cinema-rec-dot" aria-hidden="true"></span> REC</span></div>
+        <div class="hero-inner">
+          <p class="hero-badge">Independent Film Studio</p>
+          <h1 class="hero-title" id="hero-title">Every frame.<br><em>A world of its own.</em></h1>
+          <p class="hero-sub">FRAME makes independent films shaped by a sense of place, a patient camera, and the people in front of it.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#films">Explore Our Films <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="#showreel" data-showreel><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M4 2.5 13 8l-9 5.5z"/></svg> Watch Showreel</a>
+          </div>
+        </div>
+        <div class="cinema-finder-bottom"><span>THE LAST HORIZON <span class="cinema-aperture-label">/ 2.39:1</span></span><span>00:01:24:08</span></div>
+      </div>
+    </section>
+
+    <section class="stats cinema-stats" aria-labelledby="stats-title">
+      <div class="wrap-5xl">
+        <h2 class="sr-only" id="stats-title">Studio statistics</h2>
+        <dl class="stats-grid">
+          <div class="stat"><dt class="stat-label">Films produced</dt><dd class="stat-value" data-count="24">24</dd></div>
+          <div class="stat"><dt class="stat-label">Festival selections</dt><dd class="stat-value" data-count="12">12</dd></div>
+          <div class="stat"><dt class="stat-label">Countries filmed</dt><dd class="stat-value" data-count="8">08</dd></div>
+          <div class="stat"><dt class="stat-label">Years of storytelling</dt><dd class="stat-value" data-count="16">16</dd></div>
+        </dl>
+        <p class="cinema-fiction">Fictional studio statistics</p>
+      </div>
+    </section>
+
+    <section class="section cinema-films" id="films" aria-labelledby="films-title">
+      <div class="wrap-5xl">
+        <div class="cinema-section-head"><div class="section-head"><p class="section-tag">01 / The slate</p><h2 class="section-title" id="films-title">Selected Films</h2></div>
+          <p class="section-sub">Stories about the places we keep returning to, told in features, shorts, and documentaries.</p></div>
+        <div class="tabs">
+          <div class="tab-list" data-tab-label="Film categories">
+            <button class="tab" type="button" id="tab-features" aria-controls="features">Feature Films</button>
+            <button class="tab" type="button" id="tab-shorts" aria-controls="shorts">Short Films</button>
+            <button class="tab" type="button" id="tab-documentaries" aria-controls="documentaries">Documentaries</button>
+          </div>
+          <div class="tab-panels">
+            <section class="tab-panel" id="features" aria-label="Feature Films" tabindex="-1">
+              <h3 class="cinema-panel-heading">Feature Films</h3>
+              <div class="card-grid">
+            <article class="card cinema-film-card">
+              <div class="card-media cinema-poster">
+                <svg class="cinema-still" viewBox="480 0 450 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#ci-art-horizon" width="1280" height="600"/></svg>
+                <div class="cinema-poster-type" aria-hidden="true"><span>FRAME / 01</span><strong>The Last Horizon</strong></div>
+              </div>
+              <div class="card-body">
+                <p class="card-eyebrow">2026 <span aria-hidden="true">/</span> Drama <span aria-hidden="true">/</span> 104 min</p>
+                <h3 class="card-title">The Last Horizon</h3>
+                <p class="card-desc">A coastal cartographer returns home to chart a headland threatened by erosion.</p>
+                <details class="cinema-film-notes" id="film-horizon" data-film-title="The Last Horizon">
+                  <summary class="btn btn-ghost">View Details <span aria-hidden="true">↗</span></summary>
+                  <div class="cinema-detail-copy">
+              <p>Each evening she walks the same stretch of coast, collecting the memories her maps have left out. The film stays with the landscape long enough for its small changes to tell part of the story.</p>
+              <dl class="cinema-detail-spec">
+                <div><dt>Director</dt><dd>Mara Vale</dd></div><div><dt>Release</dt><dd>2026</dd></div>
+                <div><dt>Genre</dt><dd>Drama</dd></div><div><dt>Runtime</dt><dd>104 min</dd></div>
+                <div><dt>Aspect ratio</dt><dd>2.39:1 widescreen</dd></div>
+              </dl>
+            </div>
+                </details>
+              </div>
+            </article>
+            <article class="card cinema-film-card">
+              <div class="card-media cinema-poster">
+                <svg class="cinema-still" viewBox="480 0 450 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#ci-art-silence" width="1280" height="600"/></svg>
+                <div class="cinema-poster-type" aria-hidden="true"><span>FRAME / 02</span><strong>Echoes of Silence</strong></div>
+              </div>
+              <div class="card-body">
+                <p class="card-eyebrow">2025 <span aria-hidden="true">/</span> Mystery <span aria-hidden="true">/</span> 91 min</p>
+                <h3 class="card-title">Echoes of Silence</h3>
+                <p class="card-desc">A sound recordist follows an unfamiliar voice through a remote mountain valley.</p>
+                <details class="cinema-film-notes" id="film-silence" data-film-title="Echoes of Silence">
+                  <summary class="btn btn-ghost">View Details <span aria-hidden="true">↗</span></summary>
+                  <div class="cinema-detail-copy">
+              <p>Location sound was treated as a point of view. A repeated walk through a rocky pass changes meaning as the voices and distant water become harder to place.</p>
+              <dl class="cinema-detail-spec">
+                <div><dt>Director</dt><dd>Jo Chen</dd></div><div><dt>Release</dt><dd>2025</dd></div>
+                <div><dt>Genre</dt><dd>Mystery</dd></div><div><dt>Runtime</dt><dd>91 min</dd></div>
+                <div><dt>Aspect ratio</dt><dd>1.85:1</dd></div>
+              </dl>
+            </div>
+                </details>
+              </div>
+            </article>
+              </div>
+            </section>
+            <section class="tab-panel" id="shorts" aria-label="Short Films" tabindex="-1">
+              <h3 class="cinema-panel-heading">Short Films</h3>
+              <div class="card-grid">
+            <article class="card cinema-film-card">
+              <div class="card-media cinema-poster">
+                <svg class="cinema-still" viewBox="480 0 450 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#ci-art-rain" width="1280" height="600"/></svg>
+                <div class="cinema-poster-type" aria-hidden="true"><span>FRAME / 03</span><strong>After the Rain</strong></div>
+              </div>
+              <div class="card-body">
+                <p class="card-eyebrow">2025 <span aria-hidden="true">/</span> Short drama <span aria-hidden="true">/</span> 17 min</p>
+                <h3 class="card-title">After the Rain</h3>
+                <p class="card-desc">Two strangers share a doorway while waiting for the last streetcar.</p>
+                <details class="cinema-film-notes" id="film-rain" data-film-title="After the Rain">
+                  <summary class="btn btn-ghost">View Details <span aria-hidden="true">↗</span></summary>
+                  <div class="cinema-detail-copy">
+              <p>The film unfolds in one evening. Practical windows and reflected street lights carry the story from the damp blues of dusk into warm pools of color.</p>
+              <dl class="cinema-detail-spec">
+                <div><dt>Director</dt><dd>Mara Vale</dd></div><div><dt>Release</dt><dd>2025</dd></div>
+                <div><dt>Genre</dt><dd>Short drama</dd></div><div><dt>Runtime</dt><dd>17 min</dd></div>
+                <div><dt>Aspect ratio</dt><dd>1.66:1</dd></div>
+              </dl>
+            </div>
+                </details>
+              </div>
+            </article>
+            <article class="card cinema-film-card">
+              <div class="card-media cinema-poster">
+                <svg class="cinema-still" viewBox="480 0 450 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#ci-art-midnight" width="1280" height="600"/></svg>
+                <div class="cinema-poster-type" aria-hidden="true"><span>FRAME / 04</span><strong>Midnight Frame</strong></div>
+              </div>
+              <div class="card-body">
+                <p class="card-eyebrow">2024 <span aria-hidden="true">/</span> Experimental <span aria-hidden="true">/</span> 12 min</p>
+                <h3 class="card-title">Midnight Frame</h3>
+                <p class="card-desc">A projectionist pieces together a story from the lost frames of a neighborhood cinema.</p>
+                <details class="cinema-film-notes" id="film-midnight" data-film-title="Midnight Frame">
+                  <summary class="btn btn-ghost">View Details <span aria-hidden="true">↗</span></summary>
+                  <div class="cinema-detail-copy">
+              <p>Glare, dust and flickering cuts turn the projection booth into a character. A single lit window makes the city outside feel close enough to touch.</p>
+              <dl class="cinema-detail-spec">
+                <div><dt>Director</dt><dd>Ren Ibarra</dd></div><div><dt>Release</dt><dd>2024</dd></div>
+                <div><dt>Genre</dt><dd>Experimental</dd></div><div><dt>Runtime</dt><dd>12 min</dd></div>
+                <div><dt>Aspect ratio</dt><dd>1.37:1</dd></div>
+              </dl>
+            </div>
+                </details>
+              </div>
+            </article>
+              </div>
+            </section>
+            <section class="tab-panel" id="documentaries" aria-label="Documentaries" tabindex="-1">
+              <h3 class="cinema-panel-heading">Documentaries</h3>
+              <div class="card-grid">
+            <article class="card cinema-film-card">
+              <div class="card-media cinema-poster">
+                <svg class="cinema-still" viewBox="480 0 450 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#ci-art-worlds" width="1280" height="600"/></svg>
+                <div class="cinema-poster-type" aria-hidden="true"><span>FRAME / 05</span><strong>Between Two Worlds</strong></div>
+              </div>
+              <div class="card-body">
+                <p class="card-eyebrow">2026 <span aria-hidden="true">/</span> Documentary <span aria-hidden="true">/</span> 72 min</p>
+                <h3 class="card-title">Between Two Worlds</h3>
+                <p class="card-desc">A family of boatbuilders weighs what to pass on when the harbor begins to change.</p>
+                <details class="cinema-film-notes" id="film-worlds" data-film-title="Between Two Worlds">
+                  <summary class="btn btn-ghost">View Details <span aria-hidden="true">↗</span></summary>
+                  <div class="cinema-detail-copy">
+              <p>The crew returned over four seasons to record small decisions about a workshop, a boat and a way of life. Long takes preserve the rhythm of the work.</p>
+              <dl class="cinema-detail-spec">
+                <div><dt>Director</dt><dd>Jo Chen</dd></div><div><dt>Release</dt><dd>2026</dd></div>
+                <div><dt>Genre</dt><dd>Documentary</dd></div><div><dt>Runtime</dt><dd>72 min</dd></div>
+                <div><dt>Aspect ratio</dt><dd>1.85:1</dd></div>
+              </dl>
+            </div>
+                </details>
+              </div>
+            </article>
+            <article class="card cinema-film-card">
+              <div class="card-media cinema-poster">
+                <svg class="cinema-still" viewBox="480 0 450 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#ci-art-home" width="1280" height="600"/></svg>
+                <div class="cinema-poster-type" aria-hidden="true"><span>FRAME / 06</span><strong>A Place Called Home</strong></div>
+              </div>
+              <div class="card-body">
+                <p class="card-eyebrow">2024 <span aria-hidden="true">/</span> Documentary <span aria-hidden="true">/</span> 58 min</p>
+                <h3 class="card-title">A Place Called Home</h3>
+                <p class="card-desc">Three neighbors revisit the places that made them feel they belonged.</p>
+                <details class="cinema-film-notes" id="film-home" data-film-title="A Place Called Home">
+                  <summary class="btn btn-ghost">View Details <span aria-hidden="true">↗</span></summary>
+                  <div class="cinema-detail-copy">
+              <p>The film uses personal landscapes and unhurried conversations to trace the ways people describe belonging. Its final scene is a quiet return to a house on the edge of a field.</p>
+              <dl class="cinema-detail-spec">
+                <div><dt>Director</dt><dd>Ren Ibarra</dd></div><div><dt>Release</dt><dd>2024</dd></div>
+                <div><dt>Genre</dt><dd>Documentary</dd></div><div><dt>Runtime</dt><dd>58 min</dd></div>
+                <div><dt>Aspect ratio</dt><dd>1.66:1</dd></div>
+              </dl>
+            </div>
+                </details>
+              </div>
+            </article>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cinema-feature" aria-labelledby="featured-title">
+      <div class="wrap-5xl">
+        <div class="cinema-feature-frame">
+          <svg class="cinema-feature-still" viewBox="0 0 1280 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#ci-art-horizon" width="1280" height="600"/></svg>
+          <div class="cinema-feature-shade"></div>
+          <div class="cinema-feature-copy">
+            <p class="section-tag">02 / Featured film</p>
+            <h2 class="section-title" id="featured-title">The Last<br>Horizon</h2>
+            <p class="cinema-feature-meta">Mara Vale <span aria-hidden="true">/</span> 2026 <span aria-hidden="true">/</span> Drama <span aria-hidden="true">/</span> 104 min</p>
+            <p>A mapmaker returns to the coast she once left behind and finds that a disappearing headland holds more than one version of home.</p>
+            <a class="btn btn-primary" href="#featured-notes" data-feature-detail>View Film Details <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="cinema-laurel"><svg viewBox="0 0 112 60" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.25">
+  <path d="M37 54C19 47 10 32 21 7m54 47C93 47 102 32 91 7"/>
+  <path d="M18 18q-10-6-6-13 7 4 6 13m-2 11Q5 25 7 17q9 4 9 12m3 12Q9 39 8 31q8 2 11 10m10 8q-10 1-16-7 10-1 16 7m65-31q10-6 6-13-7 4-6 13m2 11q11-4 9-12-9 4-9 12m-3 12q10-2 11-10-8 2-11 10m-10 8q10 1 16-7-10-1-16 7"/>
+  <path d="M18 22q1-10 8-13 1 9-8 13m1 9q1-9 8-12 0 8-8 12m4 9q-1-10 6-14 1 8-6 14m9 8q-3-9 2-16 5 8-2 16m62-26q-1-10-8-13-1 9 8 13m-1 9q-1-9-8-12 0 8 8 12m-4 9q1-10-6-14-1 8 6 14m-9 8q3-9-2-16-5 8 2 16"/>
+</svg><span>Official selection<br>Northlight 2026</span></div>
+        </div>
+        <details class="cinema-feature-notes" id="featured-notes" data-film-title="The Last Horizon">
+          <summary>Read the featured film notes</summary>
+          <div class="cinema-detail-copy">
+              <p>Each evening she walks the same stretch of coast, collecting the memories her maps have left out. The film stays with the landscape long enough for its small changes to tell part of the story.</p>
+              <dl class="cinema-detail-spec">
+                <div><dt>Director</dt><dd>Mara Vale</dd></div><div><dt>Release</dt><dd>2026</dd></div>
+                <div><dt>Genre</dt><dd>Drama</dd></div><div><dt>Runtime</dt><dd>104 min</dd></div>
+                <div><dt>Aspect ratio</dt><dd>2.39:1 widescreen</dd></div>
+              </dl>
+            </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section cinema-gallery" id="showreel" aria-labelledby="gallery-title">
+      <div class="wrap-5xl">
+        <div class="cinema-section-head">
+          <div class="section-head"><p class="section-tag">03 / Contact sheet</p><h2 class="section-title" id="gallery-title">Frames from the Cut</h2></div>
+          <div class="cinema-gallery-controls" hidden>
+            <button class="btn btn-ghost btn-sm" type="button" data-strip-step="-1" aria-controls="filmstrip"><span aria-hidden="true">←</span><span class="sr-only">Previous frame</span></button>
+            <button class="btn btn-ghost btn-sm" type="button" data-strip-step="1" aria-controls="filmstrip"><span aria-hidden="true">→</span><span class="sr-only">Next frame</span></button>
+          </div>
+        </div>
+        <p class="sr-only" id="filmstrip-help">Scroll horizontally to view six original frames.</p>
+        <div class="cinema-filmstrip" id="filmstrip" tabindex="0" role="region" aria-label="Filmstrip frames" aria-describedby="filmstrip-help">
+          <figure class="cinema-frame">
+            <svg class="cinema-still" viewBox="0 0 1280 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#ci-art-horizon" width="1280" height="600"/></svg>
+            <figcaption><span>SC 01</span><strong>Breakwater at dusk</strong><span>00:00:00</span></figcaption>
+          </figure>
+          <figure class="cinema-frame">
+            <svg class="cinema-still" viewBox="0 0 1280 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#ci-art-silence" width="1280" height="600"/></svg>
+            <figcaption><span>SC 02</span><strong>The ridge</strong><span>00:04:00</span></figcaption>
+          </figure>
+          <figure class="cinema-frame">
+            <svg class="cinema-still" viewBox="0 0 1280 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#ci-art-rain" width="1280" height="600"/></svg>
+            <figcaption><span>SC 03</span><strong>Blue hour on Mercer Street</strong><span>00:08:00</span></figcaption>
+          </figure>
+          <figure class="cinema-frame">
+            <svg class="cinema-still" viewBox="0 0 1280 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#ci-art-midnight" width="1280" height="600"/></svg>
+            <figcaption><span>SC 04</span><strong>Window after midnight</strong><span>00:12:00</span></figcaption>
+          </figure>
+          <figure class="cinema-frame">
+            <svg class="cinema-still" viewBox="0 0 1280 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#ci-art-worlds" width="1280" height="600"/></svg>
+            <figcaption><span>SC 05</span><strong>The inlet at first light</strong><span>00:16:00</span></figcaption>
+          </figure>
+          <figure class="cinema-frame">
+            <svg class="cinema-still" viewBox="0 0 1280 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#ci-art-home" width="1280" height="600"/></svg>
+            <figcaption><span>SC 06</span><strong>End of the lane</strong><span>00:20:00</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cinema-process" id="process" aria-labelledby="process-title">
+      <div class="wrap-5xl">
+        <div class="section-head"><p class="section-tag">04 / Production</p><h2 class="section-title" id="process-title">From Page to Screen</h2></div>
+        <ol class="steps-grid cinema-timeline">
+          <li class="step"><span class="step-num" aria-hidden="true">01</span><h3 class="step-title">Concept and Script</h3><p class="step-text">Find the point of view, test the story, and put the first version on paper.</p></li>
+          <li class="step"><span class="step-num" aria-hidden="true">02</span><h3 class="step-title">Pre-production</h3><p class="step-text">Scout locations, build the shot list, and rehearse the moments that need room.</p></li>
+          <li class="step"><span class="step-num" aria-hidden="true">03</span><h3 class="step-title">Cinematography</h3><p class="step-text">Work with camera, sound, and light to capture what matters on set.</p></li>
+          <li class="step"><span class="step-num" aria-hidden="true">04</span><h3 class="step-title">Post-production</h3><p class="step-text">Shape the story in the edit, then finish color, sound, and delivery.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section cinema-studio" id="studio" aria-labelledby="studio-title">
+      <div class="wrap-5xl split flip">
+        <figure class="split-media cinema-camera reveal"><svg viewBox="0 0 620 360" role="img" aria-label="Line drawing of a twin-reel cinema camera">
+  <defs><pattern id="ci-camera-grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0v28" fill="none" stroke="currentColor" opacity=".14"/></pattern></defs>
+  <rect width="620" height="360" fill="url(#ci-camera-grid)"/>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M52 61h27m-27 0v28m514-28h-27m27 0v28M52 287v-28m0 28h27m487 0h-27m27 0v-28" opacity=".5"/>
+    <path d="M92 301h436M310 24v294" stroke-dasharray="3 6" opacity=".5"/>
+    <circle cx="249" cy="115" r="50"/><circle cx="354" cy="115" r="50"/>
+    <circle cx="249" cy="115" r="42"/><circle cx="354" cy="115" r="42"/>
+    <circle cx="249" cy="115" r="14"/><circle cx="354" cy="115" r="14"/>
+    <path d="M239 90l4 13m32 10-13 4m-12 22 1-13m94-36 4 13m32 10-13 4m-12 22 1-13" opacity=".8"/>
+    <path d="M182 168h226l18 23v75l-18 13H192l-16-12v-86z"/>
+    <path d="M425 191h37v72h-37m37-68 50-20v103l-50-17zm-288 0h-35v40h35m-34-32h-17v24h17m79 52-14 20m164-20 14 20"/>
+    <rect x="206" y="194" width="71" height="58" rx="4"/><circle cx="242" cy="223" r="17"/>
+    <path d="M308 201h81m-81 13h55m-55 14h81m-81 14h42"/>
+  </g>
+</svg><figcaption class="media-label">Studio camera / twin-reel setup</figcaption></figure>
+        <div class="split-body">
+          <p class="section-tag">05 / The studio</p><h2 class="split-title" id="studio-title">Behind the Frame</h2>
+          <p class="split-text">We start with what a location gives us. An open window, the way a room holds sound, or a performer’s smallest gesture can tell us where to put the camera.</p>
+          <p class="split-text">Director Mara Vale, cinematographer Jo Chen, and editor Ren Ibarra work together from scouting through the final cut.</p>
+          <figure class="testimonial cinema-quote"><blockquote class="ts-text">“The best shot is often the one you find after everyone has stopped looking.”</blockquote><figcaption class="ts-author">Mara Vale, fictional FRAME director</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cinema-contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap-5xl">
+        <div class="contact-card cinema-contact-card">
+          <div class="section-head"><p class="section-tag">06 / Inquiries</p><h2 class="section-title" id="contact-title">Start a Project</h2><p class="section-sub">Tell us what you’d like to make. This demo checks your brief in the browser and clears it after submission.</p></div>
+          <form class="demo-form cinema-form" data-cinema-demo autocomplete="off" aria-describedby="form-message">
+            <div class="field"><label class="field-label" for="project-name">Name</label><input class="input" id="project-name" type="text" required maxlength="120"></div>
+            <div class="field"><label class="field-label" for="project-email">Email</label><input class="input" id="project-email" type="email" required maxlength="180"></div>
+            <div class="field"><label class="field-label" for="project-type">Project type</label><select class="select" id="project-type" required><option value="">Choose a project type</option><option>Feature film</option><option>Short film</option><option>Documentary</option><option>Commissioned film</option></select></div>
+            <div class="field"><label class="field-label" for="project-budget">Budget range</label><select class="select" id="project-budget" required><option value="">Choose a range</option><option>Under $10,000</option><option>$10,000–$30,000</option><option>$30,000–$75,000</option><option>Over $75,000</option><option>Still estimating</option></select></div>
+            <div class="field cinema-full"><label class="field-label" for="project-description">Project description</label><textarea class="input" id="project-description" rows="4" maxlength="1500" required></textarea></div>
+            <div class="demo-form-actions"><button class="btn btn-primary" type="submit" disabled>Submit Project</button></div>
+            <p class="form-note" id="form-message" role="status"></p>
+            <noscript><p class="form-note">Enable JavaScript to try the demo form.</p></noscript>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cinema-faq" aria-labelledby="faq-title">
+      <div class="wrap-5xl split">
+        <div class="section-head"><h2 class="section-title" id="faq-title">Production FAQ</h2></div>
+        <div class="faq">
+          <details class="faq-item"><summary class="faq-q">What kinds of projects does FRAME make?<span class="faq-icon" aria-hidden="true"></span></summary><p class="faq-a">The fictional studio develops narrative features, shorts, documentaries, and commissioned films with a strong point of view.</p></details>
+          <details class="faq-item"><summary class="faq-q">What should I include in a project brief?<span class="faq-icon" aria-hidden="true"></span></summary><p class="faq-a">A short description, an intended audience, a rough schedule, and a budget range give a production team enough context to begin a conversation.</p></details>
+          <details class="faq-item"><summary class="faq-q">Will this form send my project brief?<span class="faq-icon" aria-hidden="true"></span></summary><p class="faq-a">The form is a demonstration. It validates your entries in the browser, clears them on success, and sends nothing.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer site-footer cinema-footer">
+    <div class="wrap-5xl">
+      <div class="footer-grid">
+        <div class="footer-brand"><a class="brand" href="#top"><img class="brand-mark" src="assets/brand-mark.svg" width="35" height="35" alt=""><span class="brand-name">FRAME</span></a><p>Every frame tells a story.</p><p>Fictional independent film production studio.</p></div>
+        <div class="footer-col"><h2>FRAME</h2><a href="#films">Films</a><a href="#studio">Studio</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
+        <div class="footer-col"><h2>SkinKit</h2><a href="https://skinkit.hashi.ccwu.cc/docs/">Theme Guide</a><a href="https://skinkit.hashi.ccwu.cc/docs/components.html">Class Reference</a><a href="https://skinkit.hashi.ccwu.cc/catalogue/">Theme Catalogue</a></div>
+      </div>
+      <div class="footer-bottom"><span>Cinema 1.0.0 / SkinKit by Hashi</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+    </div>
+  </footer>
+
+  <dialog class="cinema-dialog cinema-detail-dialog" id="film-dialog" aria-labelledby="film-dialog-title">
+    <div class="cinema-dialog-head"><h2 id="film-dialog-title"></h2><form method="dialog"><button class="btn btn-ghost btn-sm" value="close" autofocus>Close</button></form></div>
+    <div class="cinema-dialog-body" data-film-content></div>
+  </dialog>
+  <dialog class="cinema-dialog cinema-reel-dialog" id="reel-dialog" aria-labelledby="reel-dialog-title">
+    <div class="cinema-dialog-head"><h2 id="reel-dialog-title">FRAME Showreel</h2><form method="dialog"><button class="btn btn-ghost btn-sm" value="close" autofocus>Close</button></form></div>
+    <div class="cinema-dialog-body">
+      <figure class="cinema-reel-picture">
+        <svg class="cinema-reel-image" viewBox="0 0 1280 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#ci-art-horizon" width="1280" height="600"/></svg>
+        <figcaption><span data-reel-title>Breakwater at dusk</span><span data-reel-count>1 / 6</span></figcaption>
+      </figure>
+      <div class="cinema-reel-controls">
+        <button class="btn btn-ghost" type="button" data-reel-step="-1">Previous</button>
+        <button class="btn btn-primary" type="button" data-reel-play>Play</button>
+        <button class="btn btn-ghost" type="button" data-reel-step="1">Next</button>
+        <span class="sr-only" data-reel-status aria-live="polite"></span>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
